@@ -1,10 +1,10 @@
 {
-  "signature": "k47lCpMAsC8G5S2w8rZouh+EV8hyFdiuTeCT1qp9F0+AZYvbq0cePKBK715p+TQfFbQu+bknNlrZsna8JLdUBw==",
+  "signature": "J0a+M17ueJ/M8tcL86YSIOai17ioe98KwW2rP6Vw3X7JiXL1+eBZ+zTHBssO36JA7q5mmc/F43XjhEAqup46Bg==",
   "signed": {
     "approvals_keys": [
       "DITfuNhD8jgTDVoc9eEu5pC6ugvO58GP8SaeJl0yLaM="
     ],
-    "latest": "1.9.9",
+    "latest": "1.9.10",
     "message": "",
     "min_version": "",
     "offline_days": 14,
@@ -14,8 +14,8 @@
     "product": "RVM",
     "require_approval": true,
     "revoked": [],
-    "serial": 1796105689,
+    "serial": 1796119824,
     "stop_all": false,
-    "updated": "2026-12-01T06:14:49+00:00"
+    "updated": "2026-12-01T10:10:24+00:00"
   }
 }
