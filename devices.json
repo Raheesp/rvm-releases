@@ -1,5 +1,5 @@
 {
-  "signature": "xciLjjwiEWp8MYOCfrHaYAjdR/FlI01t5lMoFItRMbp2b2EiZGa+/RkCeD8lEjiEnc94/mBi/p57wPM+EA27Aw==",
+  "signature": "OPH14fM88unHwpMNSPd56c9Oz3kK0SpAvXLdodwRN89HRFB74luNlo5kBHc4eS6fVY4iKitxnvfLSjRCIB8WAA==",
   "signed": {
     "devices": {
       "3Y7E-IB4A-T7SU-LEOS": {
@@ -7,10 +7,14 @@
         "n": "Owner PC",
         "s": "approved",
         "t": "2026-10-22T04:28:43+00:00"
+      },
+      "4WQP-K3UN-X5MW-XRIV": {
+        "s": "approved",
+        "t": "2026-12-02T05:29:18+00:00"
       }
     },
     "product": "RVM",
-    "serial": 1792658763,
-    "updated": "2026-10-22T08:46:03+00:00"
+    "serial": 1796189358,
+    "updated": "2026-12-02T05:29:18+00:00"
   }
 }
