@@ -1,0 +1,196 @@
+{
+  "signature": "tk452XAC/17cRYU/9CVtkj2dgOxQb9h2KFkJkba1aYmnmkL2xZkAunVTKu1mTtd/JigSdc10OGNxC7IcbTFNCQ==",
+  "signed": {
+    "created_by": "Rahees",
+    "files": {
+      "RVM-Agent.exe": "5ef8e2d18e02894bd5b1b81cf012d735672e089556f94dfe686046ea6c22a7cf",
+      "RVM-Setup-1.9.15.exe": "d9d5bff62df97bbae14e608e9f581e0cccf64ab49f75d26ccbfbc1bcb7207fe3",
+      "RVM.exe": "f539499056b5e4e1014e577e4dd49298f26fb3bceac617a3bf9c09b5a9800180"
+    },
+    "installer": {
+      "name": "RVM-Setup-1.9.15.exe",
+      "parts": [
+        {
+          "name": "RVM-Setup-1.9.15.exe.001",
+          "sha256": "31acdac937832a5898fa8bb6d11e9bc4d3df09ba9a83af9e952a254d0cc5b4f6",
+          "size": 1048576
+        },
+        {
+          "name": "RVM-Setup-1.9.15.exe.002",
+          "sha256": "16d79ce05916f9c01cc87664f1e91ae4ac710d6bb9c2c77f5f4057c53967b319",
+          "size": 1048576
+        },
+        {
+          "name": "RVM-Setup-1.9.15.exe.003",
+          "sha256": "b6ecf88e21a38a7494dadf6af079a653dbe7d2f60d0e1eb52b8764feaa8e6a5f",
+          "size": 1048576
+        },
+        {
+          "name": "RVM-Setup-1.9.15.exe.004",
+          "sha256": "54a47293542dd394e08b016b26ef6b75fb5bb8cfcce0e43b0569816c818c685b",
+          "size": 1048576
+        },
+        {
+          "name": "RVM-Setup-1.9.15.exe.005",
+          "sha256": "fde93b31d594a29f9516ad4834f0e92963dc40fe03291f992ba496b55ff5ef3e",
+          "size": 1048576
+        },
+        {
+          "name": "RVM-Setup-1.9.15.exe.006",
+          "sha256": "0c03ca7e4230fd4db5a80fc4f55f02f28a0e7e982a9b8a5c490f74a1e47a49a5",
+          "size": 1048576
+        },
+        {
+          "name": "RVM-Setup-1.9.15.exe.007",
+          "sha256": "91a75aed05408afabcbf66ca798c9ddbd214ee109224186a8a7c89185039db69",
+          "size": 1048576
+        },
+        {
+          "name": "RVM-Setup-1.9.15.exe.008",
+          "sha256": "ce9261c2e3c9aa7afdfc40f363ed93cf712a3f713e15687c65840f4eefb45f9c",
+          "size": 1048576
+        },
+        {
+          "name": "RVM-Setup-1.9.15.exe.009",
+          "sha256": "f8faf2349fc47949999da88fc61efd94c65780dc9f8374c06885b83bf68dda92",
+          "size": 1048576
+        },
+        {
+          "name": "RVM-Setup-1.9.15.exe.010",
+          "sha256": "96aa00c5cec79fe67eade5a466722ad7540bb5df388e5727ef1170d92325549e",
+          "size": 1048576
+        },
+        {
+          "name": "RVM-Setup-1.9.15.exe.011",
+          "sha256": "54072f4e15755156cf0b8d19248b10244fd7a437a451e7a80ae0dc3d05636e4d",
+          "size": 1048576
+        },
+        {
+          "name": "RVM-Setup-1.9.15.exe.012",
+          "sha256": "36eb64f70c3faeb623f63c939e117a71ac3eb716f577fde0c42e364d5858a583",
+          "size": 1048576
+        },
+        {
+          "name": "RVM-Setup-1.9.15.exe.013",
+          "sha256": "ee1c67bb3107a6fb1cb20537a2430dcf18e9e1733b07bf78ed69b0c87b1bea5f",
+          "size": 1048576
+        },
+        {
+          "name": "RVM-Setup-1.9.15.exe.014",
+          "sha256": "6801eb3235d83826894acc27ad89c9dd7258205e3599d46a84d5091797786947",
+          "size": 1048576
+        },
+        {
+          "name": "RVM-Setup-1.9.15.exe.015",
+          "sha256": "0701c19718461f3fae652bbd11dca95d00d9037441832d6794170124a1db6c4d",
+          "size": 1048576
+        },
+        {
+          "name": "RVM-Setup-1.9.15.exe.016",
+          "sha256": "eb334dc284cbbce97c3a9679f703266c90cd2636e9c6733bda0fb570d8b40a38",
+          "size": 1048576
+        },
+        {
+          "name": "RVM-Setup-1.9.15.exe.017",
+          "sha256": "3cd30429b83acf40194ab0b308f4158e6ccedb3ea69ffc675d30bf25f216457c",
+          "size": 1048576
+        },
+        {
+          "name": "RVM-Setup-1.9.15.exe.018",
+          "sha256": "07a15e76f5b5b698d30ca8a698e8e4c6d636260a48b61e41166d971c1e8061c2",
+          "size": 1048576
+        },
+        {
+          "name": "RVM-Setup-1.9.15.exe.019",
+          "sha256": "9f03497f3acc94b284ebc35561e3d023baddedb9268ae1a96ced368889ee9cdb",
+          "size": 1048576
+        },
+        {
+          "name": "RVM-Setup-1.9.15.exe.020",
+          "sha256": "3c6aa3f347c4c94a9de75ac23c39e97716ce26f3492794d8b6b0dc4191b0beb1",
+          "size": 1048576
+        },
+        {
+          "name": "RVM-Setup-1.9.15.exe.021",
+          "sha256": "1fc8fcbf3269ce4f7f6370e406810c4fc286f27ea266908d48585fff15cf3e28",
+          "size": 1048576
+        },
+        {
+          "name": "RVM-Setup-1.9.15.exe.022",
+          "sha256": "3d3a9c1ac6cecd424160f659c0720a94e8ea147010fa86cb503c3109d6aaebc7",
+          "size": 1048576
+        },
+        {
+          "name": "RVM-Setup-1.9.15.exe.023",
+          "sha256": "f61dda417dd788e1c0e17680d2c0ffab17c697922fe1d95926d2e5b218b8a54a",
+          "size": 1048576
+        },
+        {
+          "name": "RVM-Setup-1.9.15.exe.024",
+          "sha256": "4d0951cbae21df21f0bf089c87ff6e89aae7095200db711dd58be087ac1d420f",
+          "size": 1048576
+        },
+        {
+          "name": "RVM-Setup-1.9.15.exe.025",
+          "sha256": "bc7f0341dae253bfb851f6707f07425ab68884fa9cba3d08415e8313d8c20bb5",
+          "size": 1048576
+        },
+        {
+          "name": "RVM-Setup-1.9.15.exe.026",
+          "sha256": "9cac5e9448cbe5fa5b36685cdac29915f3caf59502ec1bfdae4d67134f9961f5",
+          "size": 1048576
+        },
+        {
+          "name": "RVM-Setup-1.9.15.exe.027",
+          "sha256": "bf057fdc73f048674224ec71871ef7f069a5c00a9096db3cc3effe4182ec68c2",
+          "size": 1048576
+        },
+        {
+          "name": "RVM-Setup-1.9.15.exe.028",
+          "sha256": "a309d2bd30a6145d02ef9aaa2a28ccc7fcdb77f5c4e9429ec76142e967d6b450",
+          "size": 1048576
+        },
+        {
+          "name": "RVM-Setup-1.9.15.exe.029",
+          "sha256": "4359e115cceee30782721c0e064ac36667eb1fed3edf9b6569c2fca6097800b2",
+          "size": 1048576
+        },
+        {
+          "name": "RVM-Setup-1.9.15.exe.030",
+          "sha256": "3a0062e6c4c70a4561bc186a4c2b910e1ec6b39eaf9239668041226eb5b3c570",
+          "size": 1048576
+        },
+        {
+          "name": "RVM-Setup-1.9.15.exe.031",
+          "sha256": "c844844ee534cc5bb3645e7357cbf0a0c6bb320777e3d24564baa572d091a064",
+          "size": 1048576
+        },
+        {
+          "name": "RVM-Setup-1.9.15.exe.032",
+          "sha256": "1ef3099193fb8d6ac75b20a4958120fc210e9ecfcd623bd674d4c711e90da80e",
+          "size": 1048576
+        },
+        {
+          "name": "RVM-Setup-1.9.15.exe.033",
+          "sha256": "7a8550d0c9df68c218378a9835407f61d57558794e815a09c1f7cfe3813e283d",
+          "size": 1048576
+        },
+        {
+          "name": "RVM-Setup-1.9.15.exe.034",
+          "sha256": "60287f7c9e1369f792bc7cb5f25d23b791714b9c7e3e1a2a84a0f7475f2582e0",
+          "size": 1048576
+        },
+        {
+          "name": "RVM-Setup-1.9.15.exe.035",
+          "sha256": "44a17ffa5e3d9da28668869683db3ae041186d9a95b2f809a7ef0aba1f26ba87",
+          "size": 221896
+        }
+      ],
+      "size": 35873480,
+      "url": "https://github.com/Raheesp/rvm-releases/releases/download/v1.9.15/RVM-Setup-1.9.15.exe"
+    },
+    "product": "RVM",
+    "signed_at": "2026-12-08T15:34:12+00:00",
+    "version": "1.9.15"
+  }
+}
